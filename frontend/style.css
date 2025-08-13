@@ -1,0 +1,121 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa url("https://www.toptal.com/designers/subtlepatterns/uploads/dust_scratches.png");
+    background-repeat: repeat;
+    background-attachment: fixed;
+    background-size: auto;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===== Heading ===== */
+h1 {
+    font-weight: 600;
+    color: #2c3e50;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+/* ===== Card Design ===== */
+.card {
+    background: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== Form Elements ===== */
+.form-control, .btn {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+.form-control:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 8px rgba(106, 17, 203, 0.3);
+}
+
+/* ===== Table Styling ===== */
+.table {
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+.table thead {
+    background-color: #e3eaf1;
+    color: #2c3e50;
+}
+.table tbody tr {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.table tbody tr:hover {
+    background-color: #f2f5f9;
+    transform: scale(1.01);
+}
+
+/* ===== Buttons ===== */
+.btn-warning {
+    background-color: #f9c74f;
+    border: none;
+    color: #000;
+}
+.btn-warning:hover {
+    background-color: #f6b93b;
+    box-shadow: 0 0 10px rgba(249, 199, 79, 0.6);
+}
+
+.btn-danger {
+    background-color: #f94144;
+    border: none;
+}
+.btn-danger:hover {
+    background-color: #f3722c;
+    box-shadow: 0 0 10px rgba(249, 65, 68, 0.6);
+}
+
+.btn-light {
+    border: 1px solid #ddd;
+}
+.btn-light:hover {
+    background-color: #f2f2f2;
+    box-shadow: 0 0 10px rgba(200, 200, 200, 0.6);
+}
+
+/* ===== Table Row Animations ===== */
+@keyframes rowFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.new-row {
+    animation: rowFadeIn 0.4s ease;
+}
+
+@keyframes rowFadeOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+}
+.fade-out {
+    animation: rowFadeOut 0.3s ease forwards;
+}
+
+/* ===== SweetAlert2 Customization ===== */
+.swal2-popup {
+    font-family: 'Poppins', sans-serif;
+}
